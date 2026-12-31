@@ -2,6 +2,8 @@
 
 A small line-balancing tool for a sewing line. Enter the operations, cycle times and operators, and it shows the bottleneck, line efficiency, daily output, takt time, and which operator move would balance the line better.
 
+**[Open the live demo](https://lineflow-junaid.streamlit.app)** (if it is asleep, click the button to wake it)
+
 > **Demo uses simulated data.** Cycle times are assumed, not a time study. No real factory is shown.
 
 ![LineFlow page](docs/screenshot.png)
@@ -48,12 +50,8 @@ One line and one style at a time. Machine types, operator skill, absence, breakd
 | `tests/test_balancing.py` | 14 automated tests |
 | `requirements.txt` | Packages needed |
 
-## Put it online (free, in the browser)
-1. On GitHub, create a public repository named `lineflow`. Choose **uploading an existing file** and drag in everything from this folder.
-2. Go to [share.streamlit.io](https://share.streamlit.io), sign in with GitHub and click **Create app**.
-3. Pick the repository and set the main file to `app.py`. Under **App URL** you can choose a name. Deploy.
-
-On the free plan, an app with no visitors for 12 hours goes to sleep. A visitor wakes it with one click.
+## Hosting
+The live demo runs on Streamlit Community Cloud (free) from the `main` branch, so a change pushed to GitHub updates it. An app with no visitors for 12 hours goes to sleep, and a visitor wakes it with one click.
 
 ## Run it on a computer
 Needs Python 3.11 or newer.
